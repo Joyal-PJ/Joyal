@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flower Product Table</title>
+    <style>
+        body {
+            background-color: red; 
+            font-family: serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: black;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        table {
+            border-collapse: separate;
+            border-spacing: 2px;
+            border: 2px solid black;
+            background-color: white; 
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px 25px;
+            text-align: left;
+            color: black;
+        }
+
+        th {
+            font-weight: bold;
+            background-color: #f9f9f9;
+        }
+
+        /* Styling for the links inside the table */
+        td a {
+            color: blue;
+            text-decoration: underline;
+        }
+
+        td a:hover {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Product</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Flower Name</th>
+                <th>Price per Stem</th>
+                <th>Quantity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>F01</td>
+                <td><a href="Rose.avif" target="_blank">Red Rose</a></td>
+                <td>$2.50</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>F02</td>
+                <td><a href="lily.jpg" target="_blank">White lily</a></td>
+                <td>$4.00</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>F03</td>
+                <td><a href="Sunflower.jpg" target="_blank">SunFlower</a></td>
+                <td>$3.20</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>F04</td>
+                <td><a href="tulip.jpg" target="_blank">Tulip</a></td>
+                <td>$2.00</td>
+                <td>30</td>
+            </tr>
+            <tr>
+                <td>F05</td>
+                <td><a href="orchid.jpg" target="_blank">Orchid</a></td>
+                <td>$5.00</td>
+                <td>29</td>
+            </tr>
+                
+        </tbody>
+    </table>
+
+</body>
+</html>

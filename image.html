@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clickable Image</title>
+    <style>
+        body {
+            background-color: red;
+            font-family: serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: black;
+            margin-bottom: 30px;
+        }
+
+        .image-frame {
+            border: 5px solid black;
+            padding: 10px;
+            background-color: white;
+            box-shadow: 10px 10px 0px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .image-frame:hover {
+            transform: scale(1.05); /* Slight zoom effect when hovering */
+        }
+
+        img {
+            max-width: 400px;
+            height: auto;
+            display: block;
+        }
+
+        .navigation {
+            margin-top: 40px;
+            display: flex;
+            gap: 20px;
+        }
+
+        a {
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Clickable Image View</h1>
+
+    <a href="index.html" title="Click to go back to Registration">
+        <div class="image-frame">
+            <img src="dhanamonline-english_2025-08-11_4i2glj2z_MITS.avif" alt="Muthoot Institute of Technology and Science">
+        </div>
+    </a>
+
+    <div class="navigation">
+        <a href="trial2.html">Back to Table</a>
+        <a href="Trial.html">Home</a>
+    </div>
+
+</body>
+</html>

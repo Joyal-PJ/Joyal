@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MITS Registration</title>
+    <style>
+        body {
+            background-color: red; 
+            font-family: serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .scrolling-header { width: 100%; margin-bottom: 50px; }
+        h1 { color: black; margin: 0; text-align: center; }
+        .form-container { display: flex; flex-direction: column; gap: 15px; }
+        .input-group { display: flex; justify-content: flex-end; align-items: center; gap: 10px; color: black; }
+        input { width: 200px; padding: 3px; }
+        .link-container { margin-top: 20px; text-align: center; }
+        a { color: blue; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <marquee class="scrolling-header" behavior="scroll" direction="left">
+        <h1>WELCOME TO THE MITS</h1>
+    </marquee>
+
+    <div class="form-container">
+        <div class="input-group"><label>Roll Number:</label><input type="text"></div>
+        <div class="input-group"><label>First name:</label><input type="text"></div>
+        <div class="input-group"><label>Last name:</label><input type="text"></div>
+    </div>
+
+    <div class="link-container">
+        <a href="trial2.html">View Table</a>
+    </div>
+
+</body>
+</html>
